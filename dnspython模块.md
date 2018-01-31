@@ -1,0 +1,1 @@
+当使用www.baidu.com作为dns解析的内容，使用a记录作为方法的时候，会出现'CNAME' object has no attribute 'address'这样的错误，原因是 www.baidu.com这个域名a记录的时候，会产生www.a.shifen.com这个地址，是没有address这个属性，最开始我以为是直接输出object,，而不是输出他的address属性，后来想的解决方法是baidu.com替代www.baidu.com解决。原因我不是很清楚是什么原因
